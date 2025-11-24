@@ -1,0 +1,14 @@
+2024-11-10 15:59:08,891:ERROR:Error loading gesture recognition model: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+2024-11-10 16:00:08,078:ERROR:Error loading gesture recognition model: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+2024-11-10 16:02:01,099:INFO:Motors initialized successfully.
+2024-11-10 16:02:01,110:INFO:Sensors initialized successfully.
+2024-11-10 16:02:01,110:ERROR:Model loading failed: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+2024-11-10 16:03:41,690:INFO:Motors initialized successfully.
+2024-11-10 16:03:41,690:INFO:Sensors initialized successfully.
+2024-11-10 16:03:41,690:ERROR:Model loading failed: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+2024-11-10 16:07:15,996:INFO:Motors initialized successfully.
+2024-11-10 16:07:15,997:INFO:Sensors initialized successfully.
+2024-11-10 16:07:15,997:ERROR:Model loading failed: [Errno 2] Unable to synchronously open file (unable to open file: name = 'C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5', errno = 2, error message = 'No such file or directory', flags = 0, o_flags = 0)
+2024-11-10 16:08:39,955:INFO:Motors initialized successfully.
+2024-11-10 16:08:39,955:INFO:Sensors initialized successfully.
+2024-11-10 16:08:39,955:ERROR:Model loading failed: Model file not found at path: C:\Users\sai krishna\Desktop\robo\my_project\controllers\drone_controller\gesture_recognition_model2.h5
